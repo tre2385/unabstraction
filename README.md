@@ -1,2 +1,1 @@
-# unabstraction
-theory, application, and knowledge about unabstraction
+un-abstracction
